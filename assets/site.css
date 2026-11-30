@@ -137,7 +137,8 @@ p { margin: 0; }
 
 /* About */
 .about { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; }
-.avatar { width: 160px; height: 160px; border-radius: 999px; object-fit: cover; background: #EEF1F5; border: 1px dashed #A9B2BF; display: flex; align-items: center; justify-content: center; color: var(--muted-2); font-size: 13px; text-align: center; }
+.about picture { flex: 0 0 auto; line-height: 0; }
+.avatar { display: block; flex: 0 0 auto; width: 160px; height: 160px; border-radius: 999px; object-fit: cover; background: #EEF1F5; border: 1px solid var(--line); }
 .about-copy { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px; font-size: 17px; color: var(--ink-2); max-width: 700px; }
 
 /* FAQ */
