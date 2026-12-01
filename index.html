@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=3">
 <script type="application/ld+json">
 [
  {
@@ -37,9 +37,9 @@
   "email": "hello@routewell.ca",
   "image": "https://routewell.ca/assets/og.png",
   "logo": "https://routewell.ca/assets/icon-512.png",
-  "description": "Fixed-price Microsoft 365 automations for small firms: approval flows, intake forms and SharePoint document hubs.",
+  "description": "Fixed-price automation, websites and apps for small firms: Microsoft 365 approval flows, intake trackers and document hubs, small business websites, online booking and payments, client portals, team apps, app connections and AI assistants.",
   "slogan": "Approvals and paperwork, routed automatically.",
-  "knowsAbout": ["Microsoft 365", "SharePoint", "Power Automate", "Microsoft Forms", "Workflow automation"],
+  "knowsAbout": ["Microsoft 365", "SharePoint", "Power Automate", "Power Apps", "Microsoft Forms", "Microsoft Bookings", "Workflow automation", "Small business websites", "Client portals", "QuickBooks Online integration", "AI assistants"],
   "contactPoint": {
    "@type": "ContactPoint",
    "contactType": "sales",
@@ -88,7 +88,7 @@
     "name": "Ontario"
    }
   ],
-  "priceRange": "$250–$2,500",
+  "priceRange": "$250–$4,500",
   "hasOfferCatalog": {
    "@type": "OfferCatalog",
    "name": "Packages",
@@ -135,6 +135,66 @@
     },
     {
      "@type": "Offer",
+     "price": "2000",
+     "priceCurrency": "CAD",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Small Business Website",
+      "description": "Up to five pages with an enquiry form that lands in a tracked list, delivered in 10 business days"
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "1200",
+     "priceCurrency": "CAD",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Booking and Payments",
+      "description": "Online booking with reminders and card deposits, delivered in 5 business days"
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "3500",
+     "priceCurrency": "CAD",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Client Portal",
+      "description": "A secure place for client documents with automatic reminders, delivered in 15 business days"
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "3000",
+     "priceCurrency": "CAD",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Team App",
+      "description": "A phone and tablet app for timesheets, inspections or job photos, delivered in 15 business days"
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "1500",
+     "priceCurrency": "CAD",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "App Connection",
+      "description": "Connects two business systems such as QuickBooks Online and Microsoft 365, delivered in 7 business days"
+     }
+    },
+    {
+     "@type": "Offer",
+     "price": "2500",
+     "priceCurrency": "CAD",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "AI Assistant",
+      "description": "A website or inbox assistant that answers or drafts replies with a person approving, delivered in 10 business days"
+     }
+    },
+    {
+     "@type": "Offer",
      "priceCurrency": "CAD",
      "priceSpecification": {
       "@type": "UnitPriceSpecification",
@@ -160,7 +220,7 @@
     "name": "Do we need to buy any new software?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "No. If your team has Microsoft 365 Business Standard or higher, everything runs on what you already have. We confirm this on the first call."
+     "text": "Not for the automation packages. If your team has Microsoft 365 Business Standard or higher, they run on what you already have. A few other services have small running costs, such as website hosting or card fees, and you see them before you sign."
     }
    },
    {
@@ -207,7 +267,7 @@
  }
 ]
 </script>
-<script src="/assets/site.js?v=2" defer></script>
+<script src="/assets/site.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -223,7 +283,7 @@
       <span>Menu</span>
     </button>
     <div class="nav-links" id="nav-links">
-      <a href="/#packages">Packages</a>
+      <a href="/services/">Services</a>
       <a href="/demo/">Demos</a>
       <a href="/partners/">For IT providers</a>
       <a href="/#faq">FAQ</a>
@@ -312,7 +372,7 @@
 <section id="packages" class="section white bordered" aria-labelledby="pk-h">
   <div class="wrap stack" style="gap:40px">
     <div class="stack-sm" style="max-width:680px">
-      <h2 id="pk-h" class="h2">Three packages. Fixed prices.</h2>
+      <h2 id="pk-h" class="h2">Microsoft 365 automation. Three packages, fixed prices.</h2>
       <p class="lead" style="font-size:18px">Each package automates one process. You know the price and the delivery date before we start.</p>
     </div>
 
@@ -371,6 +431,25 @@
   </div>
 </section>
 
+<section id="more" class="section bordered" aria-labelledby="more-h">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm" style="max-width:720px">
+      <p class="eyebrow">New</p>
+      <h2 id="more-h" class="h2-sm">More than approvals and paperwork</h2>
+      <p class="muted">The same fixed prices and the same one-person service, now from the first enquiry to the final invoice.</p>
+    </div>
+    <div class="service-links">
+      <a class="industry" href="/services/#website"><h3>Small Business Website</h3><p>A fast site that brings in enquiries and puts each one on a tracked list.</p><p class="price-inline">$2,000</p><span class="more">Details</span></a>
+      <a class="industry" href="/services/#booking"><h3>Booking and Payments</h3><p>Online booking on your calendar, with reminders and card deposits.</p><p class="price-inline">$1,200</p><span class="more">Details</span></a>
+      <a class="industry" href="/services/#portal"><h3>Client Portal</h3><p>One secure place for client documents, with reminders for anything missing.</p><p class="price-inline">$3,500</p><span class="more">Details</span></a>
+      <a class="industry" href="/services/#team-app"><h3>Team App</h3><p>Timesheets, inspections and job photos from a phone, straight into one list.</p><p class="price-inline">$3,000</p><span class="more">Details</span></a>
+      <a class="industry" href="/services/#connect"><h3>App Connection</h3><p>QuickBooks, Xero or Stripe talking to Microsoft 365, with no retyping.</p><p class="price-inline">$1,500</p><span class="more">Details</span></a>
+      <a class="industry" href="/services/#ai"><h3>AI Assistant</h3><p>Answers website questions or drafts inbox replies, with a person approving.</p><p class="price-inline">$2,500</p><span class="more">Details</span></a>
+    </div>
+    <p class="muted">Starting from scratch? The <a href="/services/#bundle">Launch bundle</a> puts a website, booking and intake tracking together for $4,500. <a href="/services/">See all services and prices</a>.</p>
+  </div>
+</section>
+
 <section id="how" class="section bordered" aria-labelledby="how-h">
   <div class="wrap stack" style="gap:40px">
     <h2 id="how-h" class="h2">How it works</h2>
@@ -425,7 +504,7 @@
   <div class="wrap narrow stack">
     <h2 id="faq-h" class="h2">Questions</h2>
     <div class="faq">
-      <details><summary>Do we need to buy any new software?</summary><p>No. If your team has Microsoft 365 Business Standard or higher, everything runs on what you already have. We confirm this on the first call.</p></details>
+      <details><summary>Do we need to buy any new software?</summary><p>Not for the automation packages. If your team has Microsoft 365 Business Standard or higher, they run on what you already have. A few <a href="/services/">other services</a> have small running costs, such as website hosting or card fees, and you see them before you sign.</p></details>
       <details><summary>What if our process doesn’t fit a package?</summary><p>Most do. If yours is bigger, we split it into packages or quote it separately, always as a fixed price. If you are not sure, the Process Check maps it for you.</p></details>
       <details><summary>Who has access to our systems?</summary><p>We build and test in our own environment first. For installation you create a temporary account for us, and you remove it at handover.</p></details>
       <details><summary>What happens after handover?</summary><p>You get a written guide and own everything. The optional care plan covers fixes and small changes.</p></details>
@@ -453,7 +532,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Routewell · Mississauga, Ontario · <a href="mailto:hello@routewell.ca">hello@routewell.ca</a></p>
-    <div class="footer-links"><a href="/book/">Book a free call</a><a href="/demo/">Demos</a><a href="/industries/accounting-law/">Accounting and law</a><a href="/industries/construction-trades/">Construction and trades</a><a href="/process-check/">Process Check</a><a href="/partners/">For IT providers</a><a href="/privacy/">Privacy</a></div>
+    <div class="footer-links"><a href="/book/">Book a free call</a><a href="/services/">Services</a><a href="/demo/">Demos</a><a href="/industries/accounting-law/">Accounting and law</a><a href="/industries/construction-trades/">Construction and trades</a><a href="/process-check/">Process Check</a><a href="/partners/">For IT providers</a><a href="/privacy/">Privacy</a></div>
     <p style="flex-basis:100%">Routewell is an independent service. Microsoft 365, SharePoint, Teams and Power Automate are trademarks of Microsoft Corporation.</p>
   </div>
 </footer>

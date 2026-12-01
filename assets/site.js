@@ -54,6 +54,13 @@
       'intake-to-tracker': 'Intake to Tracker ($2,000)',
       'document-hub': 'Document Hub ($2,500)',
       'process-check': 'the $250 Process Check',
+      'website': 'a Small Business Website ($2,000)',
+      'booking-payments': 'Booking and Payments ($1,200)',
+      'client-portal': 'a Client Portal ($3,500)',
+      'team-app': 'a Team App ($3,000)',
+      'app-connection': 'an App Connection ($1,500)',
+      'ai-assistant': 'an AI Assistant ($2,500)',
+      'launch-bundle': 'the Launch bundle ($4,500)',
       'partner': 'partnering as an IT provider'
     };
     var key = new URLSearchParams(location.search).get('package');
