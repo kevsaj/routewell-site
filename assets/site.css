@@ -51,6 +51,7 @@ p { margin: 0; }
 .small { font-size: 14px; }
 .h2 { font-size: 40px; }
 .h2-sm { font-size: 34px; }
+.h1-page { font-size: 48px; line-height: 1.08; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(255, 255, 255, .94); border-bottom: 1px solid var(--line); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); }
@@ -250,6 +251,7 @@ tr:last-child td { border-bottom: 0; }
   .hero-copy h1 { font-size: 38px; }
   .h2, .cta h2 { font-size: 30px; }
   .h2-sm { font-size: 26px; }
+  .h1-page { font-size: 34px; line-height: 1.12; }
   .lead { font-size: 17px; }
   .package { padding: 24px; }
   .price { font-size: 38px; }
@@ -280,6 +282,7 @@ tr:last-child td { border-bottom: 0; }
 .stage-num { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: var(--accent); color: #fff; font-family: var(--display); font-weight: 700; font-size: 22px; }
 .price-inline { font-family: var(--display); font-weight: 700; font-size: 20px; color: var(--ink) !important; }
 .package .small.muted { margin-top: -8px; }
+.grid-3 > a.industry { align-self: start; }
 .service-links { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .service-links .industry { padding: 22px; gap: 8px; }
 .service-links .industry h3 { font-size: 19px; }
