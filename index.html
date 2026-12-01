@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Routewell · Microsoft 365 automations for small firms</title>
-<meta name="description" content="Fixed-price Microsoft 365 automations for small firms in Ontario. We replace one manual approval, intake or document process with an automated one in a week or two.">
+<title>Microsoft 365 automation for small firms in Mississauga and the GTA · Routewell</title>
+<meta name="description" content="Fixed-price Power Automate and SharePoint builds for small firms in Mississauga, Oakville and the GTA. We replace one manual approval, intake or document process with an automated one in a week or two. Free 20-minute call.">
 <link rel="canonical" href="https://routewell.ca/">
 <meta property="og:title" content="Routewell · Approvals and paperwork, routed automatically">
 <meta property="og:description" content="Fixed-price Microsoft 365 automations for small firms. One process, one price, done in a week or two.">
@@ -38,6 +38,20 @@
   "image": "https://routewell.ca/assets/og.png",
   "logo": "https://routewell.ca/assets/icon-512.png",
   "description": "Fixed-price Microsoft 365 automations for small firms: approval flows, intake forms and SharePoint document hubs.",
+  "slogan": "Approvals and paperwork, routed automatically.",
+  "knowsAbout": ["Microsoft 365", "SharePoint", "Power Automate", "Microsoft Forms", "Workflow automation"],
+  "contactPoint": {
+   "@type": "ContactPoint",
+   "contactType": "sales",
+   "email": "hello@routewell.ca",
+   "areaServed": "CA",
+   "availableLanguage": "en"
+  },
+  "potentialAction": {
+   "@type": "ReserveAction",
+   "name": "Book a free 20-minute call",
+   "target": "https://routewell.ca/book/"
+  },
   "address": {
    "@type": "PostalAddress",
    "addressLocality": "Mississauga",
@@ -230,10 +244,15 @@
         <a class="btn btn-primary" href="/book/">Book a free 20-minute call</a>
         <a class="btn btn-outline" href="#packages">See packages and prices</a>
       </div>
-      <p class="small muted">No new software to buy. No long contracts. You own everything we build.</p>
+      <ul class="trust" aria-label="Why firms choose Routewell">
+        <li>No new software to buy</li>
+        <li>Fixed price, agreed up front</li>
+        <li>Built inside your own Microsoft 365</li>
+        <li>You own everything we build</li>
+      </ul>
     </div>
     <div class="hero-media">
-      <div class="video-frame"><video src="/assets/video/approval-flow.mp4" poster="/assets/video/approval-flow.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Approval Flow walkthrough: request submitted, manager approves in Outlook, tracker updates itself"></video></div>
+      <div class="video-frame"><video src="/assets/video/approval-flow.mp4" poster="/assets/video/approval-flow.jpg" data-autoplay muted loop playsinline controls preload="metadata" aria-label="Approval Flow walkthrough, 64 seconds, no sound: request submitted, manager approves in Outlook, tracker updates itself"></video></div>
       <p class="small muted" style="margin-top:10px">Approval Flow in one minute. <a href="/demo/">See all three demos</a></p>
     </div>
   </div>
@@ -251,7 +270,42 @@
   </div>
 </section>
 
-<section id="packages" class="section white" aria-labelledby="pk-h">
+<section class="section bordered calc-section" aria-labelledby="calc-h">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm" style="max-width:720px">
+      <h2 id="calc-h" class="h2-sm">What is one manual process costing you?</h2>
+      <p class="muted">Plug in rough numbers for the process that bugs you most: chasing approvals, retyping forms, hunting for files. Nothing you type leaves this page.</p>
+    </div>
+    <form class="calc" id="calc" onsubmit="return false">
+      <fieldset>
+        <legend>Your numbers</legend>
+        <div class="field">
+          <label for="c-count">Requests or forms per month</label>
+          <input id="c-count" type="number" inputmode="numeric" min="0" step="1" value="40" aria-describedby="c-count-h">
+          <span class="hint" id="c-count-h">Time-off requests, purchase approvals, client intakes, site forms…</span>
+        </div>
+        <div class="field">
+          <label for="c-mins">Minutes lost on each one</label>
+          <input id="c-mins" type="number" inputmode="numeric" min="0" step="1" value="15" aria-describedby="c-mins-h">
+          <span class="hint" id="c-mins-h">Chasing, retyping, updating the spreadsheet, finding the file.</span>
+        </div>
+        <div class="field">
+          <label for="c-rate">Cost of an hour of staff time ($)</label>
+          <input id="c-rate" type="number" inputmode="decimal" min="0" step="1" value="45">
+        </div>
+      </fieldset>
+      <div class="calc-result" aria-live="polite">
+        <p>That adds up to about <strong id="c-hours">120 hours a year</strong>, or</p>
+        <p class="big"><span id="c-cost">$5,400</span> <span class="small muted" style="font-family:Inter,system-ui,sans-serif;font-weight:500">a year</span></p>
+        <p id="c-payback">At that rate, a $1,500 Approval Flow pays for itself in about 4 months.</p>
+        <p class="small muted">A rough estimate from your numbers, not a quote. We work out the real figure with you on the free call.</p>
+        <div class="btn-row"><a class="btn btn-primary" href="/book/">Talk it through on a free call</a></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="packages" class="section white bordered" aria-labelledby="pk-h">
   <div class="wrap stack" style="gap:40px">
     <div class="stack-sm" style="max-width:680px">
       <h2 id="pk-h" class="h2">Three packages. Fixed prices.</h2>
@@ -309,6 +363,7 @@
       <p style="max-width:720px"><strong>Care plan, $150/month.</strong> Fixes, small changes and a quick answer when something needs adjusting. Optional, cancel anytime.</p>
       <p class="small muted">50% to start, 50% on handover. A second package within 60 days is 10% off. Prices plus HST.</p>
     </div>
+    <p class="muted">Want to see one working first? <a href="/demo/">Watch the one-minute demos</a> of all three packages, recorded on real Microsoft 365 screens.</p>
   </div>
 </section>
 
@@ -357,6 +412,7 @@
       <h2 id="about-h" class="h2-sm">Who builds it</h2>
       <p>Hi, I’m Kevin. I’m a senior software developer based in Mississauga with 7+ years building on Microsoft 365, SharePoint, Power Platform and Azure, including financial automation tools at Deloitte. I started Routewell to give small firms the same kind of automation larger companies have, without the consulting-firm price.</p>
       <p>You deal with me directly, from the first call to the handover.</p>
+      <p><a href="/book/">Book 20 minutes with me</a></p>
     </div>
   </div>
 </section>
@@ -383,7 +439,7 @@
     </div>
     <div class="cta-actions">
       <a class="btn btn-light" href="/book/">Book a free call</a>
-      <p>or email <a href="mailto:hello@routewell.ca">hello@routewell.ca</a></p>
+      <p>or email <a href="mailto:hello@routewell.ca?subject=Free%20call%20request">hello@routewell.ca</a></p>
     </div>
   </div>
 </section>
@@ -393,7 +449,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Routewell · Mississauga, Ontario · <a href="mailto:hello@routewell.ca">hello@routewell.ca</a></p>
-    <div class="footer-links"><a href="/demo/">Demos</a><a href="/industries/accounting-law/">Accounting and law</a><a href="/industries/construction-trades/">Construction and trades</a><a href="/process-check/">Process Check</a><a href="/partners/">For IT providers</a><a href="/privacy/">Privacy</a></div>
+    <div class="footer-links"><a href="/book/">Book a free call</a><a href="/demo/">Demos</a><a href="/industries/accounting-law/">Accounting and law</a><a href="/industries/construction-trades/">Construction and trades</a><a href="/process-check/">Process Check</a><a href="/partners/">For IT providers</a><a href="/privacy/">Privacy</a></div>
     <p style="flex-basis:100%">Routewell is an independent service. Microsoft 365, SharePoint, Teams and Power Automate are trademarks of Microsoft Corporation.</p>
   </div>
 </footer>

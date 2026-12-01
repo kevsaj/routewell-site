@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Process Check · Routewell</title>
+<title>Process Check: map one process and get a fixed quote ($250) · Routewell</title>
 <meta name="description" content="A 60-minute paid session for $250 that maps one manual process and ends with a written scope and fixed quote, credited in full if you go ahead.">
 <link rel="canonical" href="https://routewell.ca/process-check/">
 <meta property="og:title" content="Process Check · Routewell">
@@ -27,6 +27,29 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Process Check",
+  "serviceType": "Business process review for Microsoft 365 automation",
+  "provider": {"@id": "https://routewell.ca/#business"},
+  "areaServed": "Ontario, Canada",
+  "url": "https://routewell.ca/process-check/",
+  "description": "A 60-minute paid session that maps one manual process and ends with a written scope and fixed quote, credited in full if you go ahead within 30 days.",
+  "offers": {"@type": "Offer", "price": "250", "priceCurrency": "CAD", "url": "https://routewell.ca/book/?package=process-check"}
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://routewell.ca/"},
+   {"@type": "ListItem", "position": 2, "name": "Process Check", "item": "https://routewell.ca/process-check/"}
+  ]
+ }
+]
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -60,12 +83,15 @@
     <div class="btn-row"><a class="btn btn-primary" href="/book/?package=process-check">Book a Process Check</a><a class="btn btn-outline" href="/#packages">See the packages</a></div>
   </div>
 </section>
-<section class="section bordered">
-  <div class="wrap grid" style="gap:24px">
-    <div class="card"><p class="q">What happens</p><p class="a">A 60-minute video call with you and whoever handles the process. We walk through it step by step: who starts it, who approves, where it gets stuck, what gets retyped.</p></div>
-    <div class="card"><p class="q">What you get</p><p class="a">Within two business days: a written one-page map of the process today, what the automated version does, which package fits, the fixed price and a delivery date.</p></div>
-    <div class="card"><p class="q">What it costs</p><p class="a">$250 plus HST, paid before the session. Credited in full against any package you start within 30 days.</p></div>
-    <div class="card"><p class="q">Who it suits</p><p class="a">Firms with a process that is bigger or messier than one package, or who want to see the plan in writing before deciding.</p></div>
+<section class="section bordered" aria-labelledby="pc-h">
+  <div class="wrap stack">
+    <h2 id="pc-h" class="sr-only">Details</h2>
+    <div class="grid" style="gap:24px">
+    <div class="card"><h3 class="q">What happens</h3><p class="a">A 60-minute video call with you and whoever handles the process. We walk through it step by step: who starts it, who approves, where it gets stuck, what gets retyped.</p></div>
+    <div class="card"><h3 class="q">What you get</h3><p class="a">Within two business days: a written one-page map of the process today, what the automated version does, which package fits, the fixed price and a delivery date.</p></div>
+    <div class="card"><h3 class="q">What it costs</h3><p class="a">$250 plus HST, paid before the session. Credited in full against any package you start within 30 days.</p></div>
+    <div class="card"><h3 class="q">Who it suits</h3><p class="a">Firms with a process that is bigger or messier than one package, or who want to see the plan in writing before deciding.</p></div>
+    </div>
   </div>
 </section>
 <section class="section white bordered">
@@ -81,7 +107,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Routewell · Mississauga, Ontario · <a href="mailto:hello@routewell.ca">hello@routewell.ca</a></p>
-    <div class="footer-links"><a href="/demo/">Demos</a><a href="/industries/accounting-law/">Accounting and law</a><a href="/industries/construction-trades/">Construction and trades</a><a href="/process-check/">Process Check</a><a href="/partners/">For IT providers</a><a href="/privacy/">Privacy</a></div>
+    <div class="footer-links"><a href="/book/">Book a free call</a><a href="/demo/">Demos</a><a href="/industries/accounting-law/">Accounting and law</a><a href="/industries/construction-trades/">Construction and trades</a><a href="/process-check/">Process Check</a><a href="/partners/">For IT providers</a><a href="/privacy/">Privacy</a></div>
     <p style="flex-basis:100%">Routewell is an independent service. Microsoft 365, SharePoint, Teams and Power Automate are trademarks of Microsoft Corporation.</p>
   </div>
 </footer>
