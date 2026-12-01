@@ -26,7 +26,9 @@
   if (hero) {
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var saveData = navigator.connection && navigator.connection.saveData;
-    if (!reduce && !saveData && 'IntersectionObserver' in window) {
+    // Skip autoplay on phones: the poster shows instantly and saves mobile data.
+    var small = window.matchMedia && window.matchMedia('(max-width: 760px)').matches;
+    if (!reduce && !saveData && !small && 'IntersectionObserver' in window) {
       var userPaused = false, autoPausing = false;
       hero.addEventListener('pause', function () {
         if (autoPausing) autoPausing = false; else userPaused = true;
