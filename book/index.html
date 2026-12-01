@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book a call · Routewell</title>
+<title>Book a free 20-minute call · Routewell</title>
 <meta name="description" content="Book a free 20-minute call with Routewell about automating one process in Microsoft 365.">
 <link rel="canonical" href="https://routewell.ca/book/">
-<meta property="og:title" content="Book a call · Routewell">
+<meta property="og:title" content="Book a free 20-minute call · Routewell">
 <meta property="og:description" content="Book a free 20-minute call with Routewell about automating one process in Microsoft 365.">
 <meta property="og:url" content="https://routewell.ca/book/">
 <meta property="og:type" content="website">
@@ -57,15 +57,29 @@
     <p class="eyebrow">Book a call</p>
     <h1 class="h2">Free 20-minute call</h1>
     <p class="lead">Tell us about the process that wastes the most time. You’ll leave with a clear idea of what’s possible and roughly what it costs, even if you don’t hire us.</p>
-    <div class="btn-row"><a class="btn btn-primary" id="book-link" href="https://bookings.cloud.microsoft/owa/calendar/Routewell@routewell.ca/bookings/" target="_blank" rel="noopener">Choose a time</a></div>
-    <p class="muted">Prefer email? Write to <a href="mailto:hello@routewell.ca">hello@routewell.ca</a> with a sentence about the process and two times that suit you. We reply within one business day.</p>
+    <p class="book-note" id="book-context" hidden>You’re asking about <strong data-name></strong>. Mention it when you book and we’ll come prepared.</p>
+    <div class="host">
+      <picture><source srcset="/assets/kevin.webp" type="image/webp"><img src="/assets/kevin.jpg" width="64" height="64" alt="" loading="lazy" decoding="async"></picture>
+      <p><strong>You’ll talk to Kevin</strong>, who builds every Routewell project. No sales team, no hand-offs.</p>
+    </div>
+    <div class="btn-row"><a class="btn btn-primary" href="https://bookings.cloud.microsoft/owa/calendar/Routewell@routewell.ca/bookings/" target="_blank" rel="noopener">Choose a time<span class="sr-only"> (opens Microsoft Bookings in a new tab)</span></a></div>
+    <ul class="trust" aria-label="About the call">
+      <li>Free, no obligation</li>
+      <li>20 minutes</li>
+      <li>Pick any open time in the calendar</li>
+    </ul>
+    <p class="muted">Prefer email? Write to <a id="book-mail" href="mailto:hello@routewell.ca?subject=Free%20call%20request">hello@routewell.ca</a> with a sentence about the process and two times that suit you. We reply within one business day.</p>
   </div>
 </section>
-<section class="section bordered">
-  <div class="wrap grid" style="gap:24px">
-    <div class="card"><p class="q">Before the call</p><p class="a">Think of one process: who starts it, who signs off, and where it gets stuck. That’s all we need.</p></div>
-    <div class="card"><p class="q">On the call</p><p class="a">We confirm your Microsoft 365 plan covers it, suggest the package that fits, and answer questions.</p></div>
-    <div class="card"><p class="q">After the call</p><p class="a">If you want to go ahead, a one-page scope and fixed price arrives within 24 hours.</p></div>
+<section class="section bordered" aria-labelledby="call-h">
+  <div class="wrap stack">
+    <h2 id="call-h" class="h2-sm">What to expect</h2>
+    <div class="grid" style="gap:24px">
+    <div class="card"><h3 class="q">Before the call</h3><p class="a">Think of one process: who starts it, who signs off, and where it gets stuck. That’s all we need.</p></div>
+    <div class="card"><h3 class="q">On the call</h3><p class="a">We confirm your Microsoft 365 plan covers it, suggest the package that fits, and answer questions.</p></div>
+    <div class="card"><h3 class="q">After the call</h3><p class="a">If you want to go ahead, a one-page scope and fixed price arrives within 24 hours.</p></div>
+    </div>
+    <p class="muted">Want to see the work first? <a href="/demo/">Watch the one-minute demos</a>.</p>
   </div>
 </section>
 
@@ -74,9 +88,10 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Routewell · Mississauga, Ontario · <a href="mailto:hello@routewell.ca">hello@routewell.ca</a></p>
-    <div class="footer-links"><a href="/demo/">Demos</a><a href="/industries/accounting-law/">Accounting and law</a><a href="/industries/construction-trades/">Construction and trades</a><a href="/process-check/">Process Check</a><a href="/partners/">For IT providers</a><a href="/privacy/">Privacy</a></div>
+    <div class="footer-links"><a href="/book/">Book a free call</a><a href="/demo/">Demos</a><a href="/industries/accounting-law/">Accounting and law</a><a href="/industries/construction-trades/">Construction and trades</a><a href="/process-check/">Process Check</a><a href="/partners/">For IT providers</a><a href="/privacy/">Privacy</a></div>
     <p style="flex-basis:100%">Routewell is an independent service. Microsoft 365, SharePoint, Teams and Power Automate are trademarks of Microsoft Corporation.</p>
   </div>
 </footer>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a64f1ad59ac94ac2b80f4b3e0bb533a4"}'></script>
 </body>
 </html>
