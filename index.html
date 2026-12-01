@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script type="application/ld+json">
 [
  {
@@ -207,7 +207,7 @@
  }
 ]
 </script>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -274,32 +274,36 @@
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm" style="max-width:720px">
       <h2 id="calc-h" class="h2-sm">What is one manual process costing you?</h2>
-      <p class="muted">Plug in rough numbers for the process that bugs you most: chasing approvals, retyping forms, hunting for files. Nothing you type leaves this page.</p>
+      <p class="muted">Put in rough numbers for the process that bothers you most, whether that is chasing approvals, retyping forms or hunting for files. The estimate updates as you type.</p>
     </div>
     <form class="calc" id="calc" onsubmit="return false">
-      <fieldset>
-        <legend>Your numbers</legend>
+      <fieldset class="calc-inputs">
+        <legend class="calc-label">Your numbers</legend>
         <div class="field">
-          <label for="c-count">Requests or forms per month</label>
-          <input id="c-count" type="number" inputmode="numeric" min="0" step="1" value="40" aria-describedby="c-count-h">
-          <span class="hint" id="c-count-h">Time-off requests, purchase approvals, client intakes, site forms…</span>
+          <label for="c-count">Requests or forms each month</label>
+          <span class="hint" id="c-count-h">Time-off requests, purchase approvals, client intakes, site forms</span>
+          <div class="input-group"><input id="c-count" type="number" inputmode="numeric" min="0" step="1" value="40" aria-describedby="c-count-h"><span class="unit" aria-hidden="true">per month</span></div>
         </div>
         <div class="field">
-          <label for="c-mins">Minutes lost on each one</label>
-          <input id="c-mins" type="number" inputmode="numeric" min="0" step="1" value="15" aria-describedby="c-mins-h">
-          <span class="hint" id="c-mins-h">Chasing, retyping, updating the spreadsheet, finding the file.</span>
+          <label for="c-mins">Time lost on each one</label>
+          <span class="hint" id="c-mins-h">Chasing, retyping, updating the spreadsheet, finding the file</span>
+          <div class="input-group"><input id="c-mins" type="number" inputmode="numeric" min="0" step="1" value="15" aria-describedby="c-mins-h"><span class="unit" aria-hidden="true">minutes</span></div>
         </div>
         <div class="field">
-          <label for="c-rate">Cost of an hour of staff time ($)</label>
-          <input id="c-rate" type="number" inputmode="decimal" min="0" step="1" value="45">
+          <label for="c-rate">Cost of an hour of staff time</label>
+          <span class="hint" id="c-rate-h">Include wages plus overhead such as benefits and payroll costs.</span>
+          <div class="input-group"><span class="unit unit-pre" aria-hidden="true">$</span><input id="c-rate" type="number" inputmode="decimal" min="0" step="1" value="45" aria-describedby="c-rate-h"><span class="unit" aria-hidden="true">per hour</span></div>
         </div>
       </fieldset>
-      <div class="calc-result" aria-live="polite">
-        <p>That adds up to about <strong id="c-hours">120 hours a year</strong>, or</p>
-        <p class="big"><span id="c-cost">$5,400</span> <span class="small muted" style="font-family:Inter,system-ui,sans-serif;font-weight:500">a year</span></p>
-        <p id="c-payback">At that rate, a $1,500 Approval Flow pays for itself in about 4 months.</p>
-        <p class="small muted">A rough estimate from your numbers, not a quote. We work out the real figure with you on the free call.</p>
-        <div class="btn-row"><a class="btn btn-primary" href="/book/">Talk it through on a free call</a></div>
+      <div class="calc-result">
+        <p class="calc-label">Estimated cost of this process</p>
+        <p class="calc-total" aria-live="polite"><span id="c-cost">$5,400</span><span class="per">/ year</span></p>
+        <dl class="calc-stats" aria-live="polite">
+          <div><dt>Staff time</dt><dd id="c-hours">120 hours a year</dd></div>
+          <div><dt>Approval Flow ($1,500) pays for itself in</dt><dd id="c-payback">about 4 months</dd></div>
+        </dl>
+        <a class="btn btn-light" href="/book/">Talk it through on a free call</a>
+        <p class="calc-note">A rough estimate from your numbers, not a quote. Nothing you type leaves this page.</p>
       </div>
     </form>
   </div>
@@ -315,7 +319,7 @@
     <div class="grid-3">
       <article class="package">
         <div><h3>Approval Flow</h3><p class="for">Time off, purchase requests, document sign-off.</p></div>
-        <p><span class="price">$1,500</span><span class="price-note">CAD · 5 business days</span></p>
+        <p class="price-row"><span class="price">$1,500</span><span class="price-note">CAD · 5 business days</span></p>
         <ul>
           <li>Request form your staff can fill in from any device</li>
           <li>Approvals by email or Teams, with reminders</li>
@@ -328,7 +332,7 @@
       <article class="package featured">
         <span class="badge">Most requested</span>
         <div><h3>Intake to Tracker</h3><p class="for">Client intake, site forms, service requests, checklists.</p></div>
-        <p><span class="price">$2,000</span><span class="price-note">CAD · 7 business days</span></p>
+        <p class="price-row"><span class="price">$2,000</span><span class="price-note">CAD · 7 business days</span></p>
         <ul>
           <li>A form that replaces paper, PDFs or email requests</li>
           <li>Every submission lands in one organised list</li>
@@ -340,7 +344,7 @@
 
       <article class="package">
         <div><h3>Document Hub</h3><p class="for">One place for your files that people actually use.</p></div>
-        <p><span class="price">$2,500</span><span class="price-note">CAD · 10 business days</span></p>
+        <p class="price-row"><span class="price">$2,500</span><span class="price-note">CAD · 10 business days</span></p>
         <ul>
           <li>A structured SharePoint site with clear folders and tags</li>
           <li>The right people see the right files</li>
@@ -407,7 +411,7 @@
 
 <section class="section bordered" aria-labelledby="about-h">
   <div class="wrap about">
-    <picture><source srcset="assets/kevin.webp" type="image/webp"><img class="avatar" src="assets/kevin.jpg" width="160" height="160" alt="Kevin, founder of Routewell, smiling in a blue blazer" loading="lazy" decoding="async"></picture>
+    <picture><source srcset="assets/kevin.webp" type="image/webp"><img class="avatar" src="assets/kevin.jpg" width="160" height="160" alt="Kevin, founder of Routewell, smiling in a blue blazer" decoding="async"></picture>
     <div class="about-copy">
       <h2 id="about-h" class="h2-sm">Who builds it</h2>
       <p>Hi, I’m Kevin. I’m a senior software developer based in Mississauga with 7+ years building on Microsoft 365, SharePoint, Power Platform and Azure, including financial automation tools at Deloitte. I started Routewell to give small firms the same kind of automation larger companies have, without the consulting-firm price.</p>

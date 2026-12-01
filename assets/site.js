@@ -73,16 +73,14 @@
     var update = function () {
       var hours = num('c-count') * 12 * num('c-mins') / 60;
       var cost = hours * num('c-rate');
-      document.getElementById('c-hours').textContent = fmt(hours) + ' hours a year';
+      document.getElementById('c-hours').textContent = fmt(hours) + (Math.round(hours) === 1 ? ' hour' : ' hours') + ' a year';
       document.getElementById('c-cost').textContent = '$' + fmt(cost);
       var pay = document.getElementById('c-payback');
       if (cost > 0) {
         var months = 1500 / (cost / 12);
-        pay.textContent = months <= 1
-          ? 'At that rate, a $1,500 Approval Flow pays for itself in under a month.'
-          : 'At that rate, a $1,500 Approval Flow pays for itself in about ' + Math.ceil(months) + ' months.';
+        pay.textContent = months <= 1 ? 'under a month' : months > 36 ? 'over 3 years' : 'about ' + Math.ceil(months) + ' months';
       } else {
-        pay.textContent = 'Fill in the three numbers to see an estimate.';
+        pay.textContent = '–';
       }
     };
     calc.addEventListener('input', update);
