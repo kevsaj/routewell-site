@@ -23,8 +23,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=5">
-<script src="/assets/site.js?v=5" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=6">
+<script src="/assets/site.js?v=6" defer></script>
 <script type="application/ld+json">
 [
  {
@@ -121,9 +121,9 @@
 <section class="section white">
   <div class="wrap stack" style="gap:56px">
     <div class="stack-sm" style="max-width:720px">
-      <p class="eyebrow">Demos</p>
       <h1 class="h2">See it working before you talk to anyone.</h1>
       <p class="lead">Each one-minute walkthrough shows one package end to end, with sample data: what your staff fill in, what managers see, and what updates itself.</p>
+      <nav class="jump jump-plain" aria-label="Jump to a demo" style="margin-top:8px"><a href="#approval-flow">Approval Flow</a><a href="#intake-to-tracker">Intake to Tracker</a><a href="#document-hub">Document Hub</a></nav>
     </div>
     <div>
     <div class="demo">
@@ -133,7 +133,7 @@
     <details class="steps-text"><summary>Read what happens in the video</summary><ol><li>A staff member fills in a short request form.</li><li>It lands in the tracker straight away, marked Pending.</li><li>The manager gets an approval request in Outlook.</li><li>If nobody responds, a reminder goes out on its own.</li><li>One click to approve, with an optional comment.</li><li>The tracker updates itself with the decision.</li><li>The requester hears back by email, automatically.</li></ol></details>
   </div>
   <div class="stack-sm">
-    <h2 class="h2-sm">Approval Flow</h2>
+    <h2 class="h2-sm" id="approval-flow">Approval Flow</h2>
     <p class="muted">For time off, purchase requests and document sign-off. $1,500, 5 business days.</p>
     <ul><li>A staff member fills in a short request form</li><li>The manager gets an approval card in Teams or Outlook</li><li>The tracker updates itself and the requester is notified</li><li>Reminders go out if nobody responds</li></ul>
     <div class="btn-row" style="margin-top:8px"><a class="btn btn-primary" href="/book/?package=approval-flow">Talk about Approval Flow</a></div>
@@ -146,7 +146,7 @@
     <details class="steps-text"><summary>Read what happens in the video</summary><ol><li>Before: PDFs, paper, email threads and a spreadsheet nobody trusts.</li><li>A client fills in a short form on your website.</li><li>It lands in the tracker instantly, with an owner and a due date.</li><li>The owner is picked by service type, and the team is told.</li><li>Anything past due turns red in the tracker.</li><li>Every morning, a digest email lists what is overdue.</li><li>A board shows every request by stage, at a glance.</li></ol></details>
   </div>
   <div class="stack-sm">
-    <h2 class="h2-sm">Intake to Tracker</h2>
+    <h2 class="h2-sm" id="intake-to-tracker">Intake to Tracker</h2>
     <p class="muted">For client intake, site forms, service requests and checklists. $2,000, 7 business days.</p>
     <ul><li>A form replaces the PDF, paper or email request</li><li>Each submission lands in one list with an owner</li><li>Overdue items trigger reminders</li><li>A dashboard shows what is open, late and done</li></ul>
     <div class="btn-row" style="margin-top:8px"><a class="btn btn-primary" href="/book/?package=intake-to-tracker">Talk about Intake to Tracker</a></div>
@@ -159,7 +159,7 @@
     <details class="steps-text"><summary>Read what happens in the video</summary><ol><li>Before: files live in inboxes, desktops and old shared drives.</li><li>One SharePoint library for client files, with tags on every file.</li><li>Views sort them for you, for example every file grouped by client.</li><li>Payroll files open only to the Payroll team. Everything else stays shared.</li><li>Templates for the letters you send most sit right in the New menu.</li><li>Pick one, fill in the blanks, and it is saved straight into the library.</li><li>Search by client, and every matching file comes up.</li></ol></details>
   </div>
   <div class="stack-sm">
-    <h2 class="h2-sm">Document Hub</h2>
+    <h2 class="h2-sm" id="document-hub">Document Hub</h2>
     <p class="muted">For firms whose files live in email, desktops and shared drives. $2,500, 10 business days.</p>
     <ul><li>One SharePoint site with clear libraries and tags</li><li>Permissions so the right people see the right files</li><li>Templates for the documents you create most</li><li>Search that finds things by client, matter or project</li></ul>
     <div class="btn-row" style="margin-top:8px"><a class="btn btn-primary" href="/book/?package=document-hub">Talk about Document Hub</a></div>
@@ -172,6 +172,23 @@
         <p class="muted">Tell us about it on a free 20-minute call. If it is bigger than one package, the $250 Process Check maps it and gives you a fixed quote, credited in full if you go ahead.</p>
       </div>
       <div class="btn-row"><a class="btn btn-primary" href="/book/">Book a free call</a><a class="btn btn-outline" href="/process-check/">About the Process Check</a></div>
+    </div>
+  </div>
+</section>
+<section class="section bordered" aria-labelledby="next-h">
+  <div class="wrap stack" style="gap:32px">
+    <div class="about">
+      <picture><source srcset="/assets/kevin.webp" type="image/webp"><img class="avatar" src="/assets/kevin.jpg" width="160" height="160" alt="Kevin, founder of Routewell, smiling in a blue blazer" loading="lazy" decoding="async"></picture>
+      <div class="about-copy">
+        <h2 id="next-h" class="h2-sm">Built by the person you talk to</h2>
+        <p>I’m Kevin, a senior software developer in Mississauga with 7+ years on Microsoft 365, SharePoint and Power Platform. I built every screen in these videos, and I’ll build yours the same way: in a test environment first, then in your Microsoft 365 once you’re happy.</p>
+        <p><a href="/#about">More about me</a></p>
+      </div>
+    </div>
+    <div class="service-links">
+      <a class="industry" href="/industries/accounting-law/"><h3>Accounting, bookkeeping and law</h3><p>Engagement letter sign-off, client intake and a document site by client and matter.</p><span class="more">See examples for your firm</span></a>
+      <a class="industry" href="/industries/construction-trades/"><h3>Construction, engineering and trades</h3><p>Purchase requests, site forms and safety checklists from a phone, in one tracker.</p><span class="more">See examples for your firm</span></a>
+      <a class="industry" href="/services/"><h3>Websites, portals and apps</h3><p>Booking and payments, client portals, team apps and AI assistants, all at fixed prices.</p><span class="more">See all services and prices</span></a>
     </div>
   </div>
 </section>

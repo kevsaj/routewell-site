@@ -66,7 +66,7 @@ p { margin: 0; }
 .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 15px; }
 .nav-links a { color: var(--muted); text-decoration: none; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: 6px; }
-.nav-links a.btn:hover { color: #fff; text-decoration: none; }
+.nav-links a.btn:hover, .nav-links a.btn[aria-current="page"] { color: #fff; text-decoration: none; }
 .site-nav .header-cta { display: none; }
 
 .menu-btn { display: none; align-items: center; gap: 8px; min-height: 44px; padding: 8px 14px; border: 1px solid #C9CFD8; border-radius: 8px; background: #fff; color: var(--ink); font: inherit; font-weight: 600; font-size: 15px; cursor: pointer; }
@@ -229,7 +229,7 @@ html:not(.js) .calc-section { display: none; }
 .prose ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
 
 /* Table */
-.table-box { overflow-x: auto; padding: 4px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+.table-box { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
 table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 15px; }
 th, td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { background: var(--ground); font-weight: 700; }
@@ -323,4 +323,28 @@ p, li, summary, dd { text-wrap: pretty; }
   .brand { gap: 8px; }
   .brand span { font-size: 18px; }
   .js .site-nav .header-cta { padding: 8px 12px; font-size: 14px; }
+}
+
+/* Two-column page heroes (book, process check) */
+.page-hero { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.page-hero > .stack { max-width: 720px; }
+.aside-card { background: var(--ground); border: 1px solid var(--line); border-radius: 18px; padding: 28px 30px; display: flex; flex-direction: column; gap: 16px; }
+.aside-title { font-size: 22px; }
+.agenda { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.agenda li { display: grid; grid-template-columns: 96px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line-2); font-size: 16px; color: var(--ink-2); }
+.agenda li:first-child { border-top: 0; padding-top: 4px; }
+.agenda .t { font-weight: 700; color: var(--signal); font-size: 15px; }
+.aside-note { font-size: 15px; color: var(--muted-2); }
+.aside-card.doc { background: var(--card); box-shadow: 0 1px 2px rgba(30, 28, 26, .05), 0 18px 36px -20px rgba(30, 28, 26, .25); border-top: 6px solid var(--accent); }
+.doc-meta { font-size: 14px; color: var(--muted-2); }
+.doc-lines { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; color: var(--ink-2); }
+.doc-lines li::marker { color: var(--accent); font-weight: 700; }
+.doc-lines strong { color: var(--ink); }
+.jump-plain a { padding: 8px 18px; }
+@media (max-width: 900px) {
+  .page-hero { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 640px) {
+  .aside-card { padding: 22px 20px; }
+  .agenda li { grid-template-columns: 1fr; gap: 2px; }
 }
