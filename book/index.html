@@ -25,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=5">
-<script src="/assets/site.js?v=5" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=6">
+<script src="/assets/site.js?v=6" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -46,16 +46,16 @@
       <a href="/demo/">Demos</a>
       <a href="/partners/">For IT providers</a>
       <a href="/#faq">FAQ</a>
-      <a class="btn btn-primary" href="/book/">Book a free call</a>
+      <a class="btn btn-primary" href="/book/" aria-current="page">Book a free call</a>
     </div>
   </nav>
 </header>
 
 <main id="main">
 <section class="section white">
-  <div class="wrap narrow stack">
-    <p class="eyebrow">Book a call</p>
-    <h1 class="h2">Free 20-minute call</h1>
+  <div class="wrap page-hero">
+  <div class="stack">
+    <h1 class="h2">Book a free 20-minute call</h1>
     <p class="lead">Tell us about the process that wastes the most time. You’ll leave with a clear idea of what’s possible and roughly what it costs, even if you don’t hire us.</p>
     <p class="book-note" id="book-context" hidden>You’re asking about <strong data-name></strong>. Mention it when you book and we’ll come prepared.</p>
     <div class="host">
@@ -70,13 +70,23 @@
     </ul>
     <p class="muted">Prefer email? Write to <a id="book-mail" href="mailto:hello@routewell.ca?subject=Free%20call%20request">hello@routewell.ca</a> with a sentence about the process and two times that suit you. We reply within one business day.</p>
   </div>
+  <aside class="aside-card" aria-labelledby="agenda-h">
+    <h2 id="agenda-h" class="aside-title">How the 20 minutes go</h2>
+    <ol class="agenda">
+      <li><span class="t">First 5 min</span><span>You tell me about the process, website or bookings that eat your week.</span></li>
+      <li><span class="t">Next 10 min</span><span>We look at what you already have and sketch what the fixed version would do.</span></li>
+      <li><span class="t">Last 5 min</span><span>A rough price, a timeline and whether a package fits. Then you decide, no pressure.</span></li>
+    </ol>
+    <p class="aside-note">No slides and no sales pitch. If we’re not the right fit, I’ll say so.</p>
+  </aside>
+  </div>
 </section>
 <section class="section bordered" aria-labelledby="call-h">
   <div class="wrap stack">
     <h2 id="call-h" class="h2-sm">What to expect</h2>
     <div class="grid" style="gap:24px">
     <div class="card"><h3 class="q">Before the call</h3><p class="a">Think of one thing that eats your week: a process, your website, your bookings. Who is involved, and where it gets stuck. That’s all we need.</p></div>
-    <div class="card"><h3 class="q">On the call</h3><p class="a">We check what you already have, suggest the service that fits best, and answer questions.</p></div>
+    <div class="card"><h3 class="q">What it costs</h3><p class="a">Nothing. The call is free, and so is the written scope and fixed price that follow if you want one.</p></div>
     <div class="card"><h3 class="q">After the call</h3><p class="a">If you want to go ahead, a one-page scope and fixed price arrives within 24 hours.</p></div>
     </div>
     <p class="muted">Want to see the work first? <a href="/demo/">Watch the one-minute demos</a>.</p>
